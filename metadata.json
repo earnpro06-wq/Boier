@@ -1,0 +1,7 @@
+{
+  "description": "Sazzad's AI Study Master - Transform book images into study questions.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "AI Study Master"
+}
